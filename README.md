@@ -38,11 +38,3 @@ Needs Node.js 18+ and MongoDB. Copy `server/.env.example` to `server/.env`, run 
 ## Known limitations
 No authentication, no pagination, incidents cannot be edited after creation.
 
-## Screenshots
-TODO
-
-## AI development experience
-An AI assistant (Claude) generated the initial code.
-
-### Code0 tasks
-TODO: 3–5 tasks, each with what was asked, how it helped, what was verified and the outcome.
