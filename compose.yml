@@ -1,0 +1,9 @@
+services:
+  app:
+    image: mcr.microsoft.com/devcontainers/javascript-node:22
+    volumes: ["..:/workspace"]
+    command: sleep infinity
+    environment:
+      MONGODB_URI: mongodb://db:27017/incidentdesk
+  db:
+    image: mongo:7
